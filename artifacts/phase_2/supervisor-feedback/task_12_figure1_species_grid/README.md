@@ -19,6 +19,12 @@ Script: `notebooks/phase 2/supervisor-feedback/task_12_figure1_species_grid/figu
   1280 x 1024 and the other 14 species at 2560 x 1909-2048, so a scale bar may
   differ between tiles.
 
+## 14-species version (09-11-2026)
+
+`fig1_species_grid_14species.{pdf,png}` (`figure1_clean14.py`): same images, without *Callitris*, *Cunninghamia*,
+*Fokienia*; 2 rows × 7, each name on one line. To fit *Xanthocyparis vietnamensis* on one line at 178 mm, the
+label font is 5.1 pt.
+
 ## How the image was chosen
 
 1. Candidates: all 5 CV v2 models classify the photo correctly (held-out
